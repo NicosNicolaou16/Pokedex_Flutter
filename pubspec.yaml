@@ -45,9 +45,9 @@ dependencies:
   cached_network_image: ^4.1.2
   get_it: ^9.3.0
   percentages_with_animation: ^1.2.0
-
-  material_ui: any
+  material_ui: ^1.14.0
   cupertino_ui: any
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
