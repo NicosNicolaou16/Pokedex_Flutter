@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex_flutter/views/pokemon_list_screen/pokemon_list_screen.dart';
 
 class MyApp extends StatelessWidget {

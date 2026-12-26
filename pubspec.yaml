@@ -46,6 +46,8 @@ dependencies:
   get_it: ^9.3.0
   percentages_with_animation: ^1.2.0
 
+  material_ui: any
+  cupertino_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
