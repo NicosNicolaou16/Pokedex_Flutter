@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:pokedex_flutter/data/database/entities/pokemon_entity.dart';
 
 abstract class PokemonDetailsEvents {}

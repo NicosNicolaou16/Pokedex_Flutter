@@ -50,8 +50,8 @@ This project is built with **[Dart](https://dart.dev/)** and the **[Flutter](htt
 
 ## 🔧 Versioning
 
-*   **Flutter SDK Version:** 3.47.7
-*   **Dart Version:** 3.13.5
+*   **Flutter SDK Version:** 3.50.4
+*   **Dart Version:** 3.14.4
 
 ## 📚 APIs & References
 
