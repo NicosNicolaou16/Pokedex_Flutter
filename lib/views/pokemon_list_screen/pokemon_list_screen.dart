@@ -115,6 +115,7 @@ class _PokemonListScreenState extends State<PokemonListScreen> {
         Navigator.push(
           context,
           MaterialPageRoute(
+            allowSnapshotting: false,
               builder: (context) => PokemonDetailsScreen(
                     pokemonEntity: pokemonEntity,
                   )),
