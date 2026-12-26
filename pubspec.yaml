@@ -39,7 +39,7 @@ dependencies:
   flutter_bloc: ^9.1.4
   dio: ^5.11.1
   drift: ^2.36.0
-  sqlite3: ^3.7.1
+  sqlite3: ^3.9.4
   path_provider: ^2.1.7
   path: ^1.9.0
   cached_network_image: ^4.1.2
