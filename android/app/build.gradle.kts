@@ -48,7 +48,7 @@ android {
 
     externalNativeBuild {
         cmake {
-            version = "4.1.2"
+            version = "4.4.5"
         }
     }
 }
